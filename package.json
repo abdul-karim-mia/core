@@ -1,7 +1,7 @@
 {
   "private": true,
   "version": "3.5.47",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.js",
